@@ -42,11 +42,11 @@
 * index on `source_url, unique: true`
 * `belongs_to :artist`
 * `belongs_to :album`
-* `has_many :track_likes`
-* `has_many :playlist_tracks`
+* `has_many :track_likes, foreign_key: :track_id`
+* `has_many :playlist_tracks, foreign_key: :track_id`
 * `has_many :playlists, through: :playlist_tracks, source: :playlist`
-* `has_many :likes, through: :track_likes`
-
+* `has_many :likes, through: :track_likes, foreign_key: :track_id`
+* `has_many :likers, through :likes`
 
 # `albums`
 | **column name** | **data type** | **details**                    |
