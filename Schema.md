@@ -42,8 +42,10 @@
 * index on `source_url, unique: true`
 * `belongs_to :artist`
 * `belongs_to :album`
+* `has_many :track_likes`
 * `has_many :playlist_tracks`
-* `has_many :playlists, through: :playlist_tracks, source: :playlist_id`
+* `has_many :playlists, through: :playlist_tracks, source: :playlist`
+* `has_many :likes, through: :track_likes`
 
 
 # `albums`
@@ -81,8 +83,8 @@
 * index on `track_id`
 * index on `title`
 * `has_many :playlist_tracks`
-* `has_many :tracks, through: playlist_tracks, source: track_id`
-* `has_many :artists, through: :tracks, source: artist_id`
+* `has_many :tracks, through: :playlist_tracks, source: :track`
+* `has_many :artists, through: :tracks`
 
 # `playlist_tracks`
 
