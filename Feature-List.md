@@ -21,9 +21,10 @@ WaveCave, a SoundCloud clone, is a music sharing platform that allows users to u
 * Users can view how many likes a track has received as well as a list of users who left said likes (READ)
 * Signed in users can remove their likes from track (DESTROY)
 # Bonus Features
-### 6. Playlists [CREATE, READ, UPDATE, and DESTROY] - (1/19/2023, 2 days)
-* Signed in users can create playlists of their favorite tracks (CREATE)
-* Users can listen to playlists (READ)
-* Signed in users can add or remove songs from playlists they've created, or add tags to make their playlists more easily searchable
+### 6. Playlists/Albums [CREATE, READ, UPDATE, and DESTROY] - (1/19/2023, 2 days)
+* Signed in users can create playlists/albums* of their favorite tracks (CREATE) - * albums can only be created by a user if all tracks in the album were uploaded by said user
+* Users can listen to playlists/albums (READ)
+* Signed in users can add or remove songs from playlists they've created, or add tags to make their playlists more easily searchable (UPDATE)
+* Signed in users can delete playlists/albums they've created (DESTROY)
 ### 7. Search Engine 
 * Users can search by tag or terms to find tracks or artists they're looking for.
