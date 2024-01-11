@@ -2,7 +2,8 @@
 
 WaveCave, a SoundCloud clone, is a music sharing platform that allows users to upload, listen to, and like tracks/albums, add tracks/albums to playlists, and leave comments on tracks at specific timestamps of the track's duration.
 
-### 1. Hosting (1/11/2023)
+### 1. Hosting (1/11/2023, 1 day)
+* Will be hosted on Hiroku/Render
 ### 2. New Account Creation, login, demo login - (1/12/2023, 2 days)
 * Users can sign sign up/sign in, and sign out.
 * Users can sign in with a demo login.
@@ -23,7 +24,6 @@ WaveCave, a SoundCloud clone, is a music sharing platform that allows users to u
 * Signed in users can leave a like on tracks **(CREATE)**
 * Users can view how many likes a track has received as well as a list of users who left said likes **(READ)**
 * Signed in users can remove their likes from track **(DESTROY)**
-# Bonus Features
 ### 6. Playlists/Albums - (1/19/2023, 2 days)
 #### [CREATE, READ, UPDATE, and DESTROY]
 * Signed in users can create playlists/albums* of their favorite tracks **(CREATE)** 
@@ -31,5 +31,14 @@ WaveCave, a SoundCloud clone, is a music sharing platform that allows users to u
 * Users can listen to playlists/albums **(READ)**
 * Signed in users can add or remove songs from playlists they've created, or add tags to make their playlists more easily searchable **(UPDATE)**
 * Signed in users can delete playlists/albums they've created **(DESTROY)**
-### 7. Search Engine 
-* Users can search by tag or terms to find tracks or artists they're looking for.
+### 7. Production README - (1/20/2023, 1 day)
+* Will include a full project schema reflecting the table schemas as they are in the official release of the app
+* Will include a list of features and how to use them/navigate the app
+* Will include a wireframe reflective of the final layout of the page including CSS styling
+* Will include a live link to the latest official release of the app, hosted on Heroku/Render
+# Bonus Features
+### 8. Followers - (1/20/2023, 2 days)
+#### [CREATE, READ, DESTROY]
+* Users will be able to see a list of their followers (if they are signed in) as well as others' **(READ)**
+* Users will be able to follow/unfollow **(CREATE, DESTROY)**
+* Once following someone, the live feed page will include their tracks/albums in the feed
