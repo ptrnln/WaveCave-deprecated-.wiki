@@ -75,7 +75,7 @@ entities: {
     }
   },
   errors: {
-    login: ["Incorrect username/password combination"]
+    login: ["Incorrect username/password combination"],
     commentForm: ["Comment body cannot be blank"]
   },
   session: {
