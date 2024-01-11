@@ -32,8 +32,8 @@ entities: {
         description: "Hit 2017 single from Porter Robinson",
         genre: "Trance",
         albumId: 3,
-        sourceUrl: "assets/sound_files/f83sd42dvf.wav",
-        imageUrl: "assets/images/jhso193ds.png",
+        sourceUrl: "/assets/sound_files/f83sd42dvf.wav",
+        imageUrl: "/assets/images/jhso193ds.png",
         fileType: ".wav",
         duration: 267.78
       }
@@ -45,7 +45,7 @@ entities: {
         title: "Virtual Self EP",
         description: "A self-titled EP from Virtual Self",
         genre: "Trance",
-        imageUrl: "assets/images/jhso193ds.png",
+        imageUrl: "/assets/images/jhso193ds.png",
         releaseDate: "2017-11-29"
       }
     },
