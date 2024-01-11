@@ -1,0 +1,52 @@
+* `/`
+    - `TrackIndex`
+        - `TrackIndexItem`
+    - `PlaylistIndex`
+        - `PlaylistIndexItem`
+    - `AlbumIndex`
+        - `AlbumIndexItem`
+    - `NavBar`
+    - `PlayBar`
+* `/login`
+    - `SessionForm`
+    - `NavBar`
+    - `PlayBar`
+* `/signup`
+    - `SessionForm`
+    - `NavBar`
+    - `PlayBar`
+* `users/:userId`
+    - `UserShow`
+    - `TrackIndex`
+        - `TrackIndexItem`
+    - `PlaylistIndex`
+        - `PlaylistIndexItem`
+    - `AlbumIndex`
+        - `AlbumIndexItem`
+    - `NavBar`
+    - `PlayBar`
+* `tracks/new`
+    - `TrackForm`
+    - `NavBar`
+    - `PlayBar`
+* `tracks/:trackId`
+    - `TrackShow`
+    - `NavBar`
+    - `PlayBar`
+* `tracks/:trackId/edit`
+    - `TrackShow`
+    - `NavBar`
+    - `PlayBar`
+* `playlists/new`
+    - `PlaylistForm`
+    - `NavBar`
+    - `PlayBar`
+* `playlists/:playlistId`
+    - `TrackIndex`
+        - `TrackIndexItem`
+    - `NavBar`
+    - `PlayBar`
+* `playlists/:playlistId/edit`
+    - `PlaylistForm`
+    - `NavBar`
+    - `PlayBar`
