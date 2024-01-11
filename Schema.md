@@ -1,14 +1,14 @@
 # `users`
 
-| **column name** | **data type** | **details**               |
-|-----------------|---------------|---------------------------|
-| id              | bigint        | not null, primary key     |
-| username        | string        | not null, indexed, unique |
-| email           | string        | not null, indexed, unique |
-| password_digest | string        | not null                  |
-| session_token   | string        | not null, indexed, unique |
-| created_at      | datetime      | not null                  |
-| updated_at      | datetime      | not null                  |
+| **column name**  | **data type** | **details**               |
+|------------------|---------------|---------------------------|
+| `id`             | bigint        | not null, primary key     |
+| `username`       | string        | not null, indexed, unique |
+| `email`          | string        | not null, indexed, unique |
+| `password_digest`| string        | not null                  |
+| `session_token`  | string        | not null, indexed, unique |
+| `created_at`     | datetime      | not null                  |
+| `updated_at`     | datetime      | not null                  |
 
 * index on `username, unique: true`
 * index on `email, unique: true`
@@ -19,20 +19,20 @@
 
 # `tracks`
 
-| **column name** | **data type** | **details**                    |
-|-----------------|---------------|--------------------------------|
-| id              | bigint        | not null, primary key          |
-| artist_id       | bigint        | not null, indexed, foreign key |
-| title           | string        | not null, indexed              |
-| description     | text          |                                |
-| genre           | string        |                                |
-| album_id        | bigint        | indexed, foreign key           |
-| source_url      | string        | not null, indexed, unique      |
-| image_url       | string        |                                |
-| file_type       | string        | not null                       |
-| duration        | float         | not null                       |
-| created_at      | datetime      | not null                       |
-| updated_at      | datetime      | not null                       |
+| **column name**   | **data type** | **details**                    |
+|-------------------|---------------|--------------------------------|
+| `id`              | bigint        | not null, primary key          |
+| `artist_id`       | bigint        | not null, indexed, foreign key |
+| `title`           | string        | not null, indexed              |
+| `description`     | text          |                                |
+| `genre`           | string        |                                |
+| `album_id`        | bigint        | indexed, foreign key           |
+| `source_url`      | string        | not null, indexed, unique      |
+| `image_url`       | string        |                                |
+| `file_type`       | string        | not null                       |
+| `duration`        | float         | not null                       |
+| `created_at`      | datetime      | not null                       |
+| `updated_at`      | datetime      | not null                       |
 
 * `artist_id` references `users`
 * `album_id` references `albums`
@@ -51,15 +51,15 @@
 # `albums`
 | **column name** | **data type** | **details**                    |
 |-----------------|---------------|--------------------------------|
-| id              | bigint        | not null, primary key          |
-| artist_id       | bigint        | not null, indexed, foreign key |
-| title           | string        | not null, indexed              |
-| description     | text          |                                |
-| genre           | string        |                                |
-| image_url       | string        |                                |
-| release_date    | datetime      | not null                       |
-| created_at      | datetime      | not null                       |
-| updated_at      | datetime      | not null                       |
+| `id`             | bigint        | not null, primary key          |
+| `artist_id`      | bigint        | not null, indexed, foreign key |
+| `title`           | string        | not null, indexed              |
+| `description`     | text          |                                |
+| `genre`           | string        |                                |
+| `image_url`       | string        |                                |
+| `release_date`    | datetime      | not null                       |
+| `created_at`      | datetime      | not null                       |
+| `updated_at`      | datetime      | not null                       |
 
 * `artist_id` references `users`
 * index on `artist_id`
@@ -70,13 +70,13 @@
 
 | **column name** | **data type** | **details**                    |
 |-----------------|---------------|--------------------------------|
-| id              | bigint        | not null, primary key          |
-| title           | string        | not null, indexed              |
-| description     | text          |                                |
-| genre           | string        |                                |
-| image_url       | string        |                                |
-| created_at      | datetime      | not null                       |
-| updated_at      | datetime      | not null                       |
+| `id`            | bigint        | not null, primary key          |
+| `title`         | string        | not null, indexed              |
+| `description`   | text          |                                |
+| `genre`         | string        |                                |
+| `image_url`     | string        |                                |
+| `created_at`    | datetime      | not null                       |
+| `updated_at`    | datetime      | not null                       |
 
 * `artist_id` references `users`
 * index on `artist_id`
@@ -90,11 +90,11 @@
 
 | **column name** | **data type** | **details**                    |
 |-----------------|---------------|--------------------------------|
-| id              | bigint        | not null, primary key          |
-| playlist_id     | bigint        | not null, indexed, foreign key |
-| track_id        | bigint        | not null, indexed, foreign key |
-| created_at      | datetime      | not null                       |
-| updated_at      | datetime      | not null                       |
+| `id`            | bigint        | not null, primary key          |
+| `playlist_id`   | bigint        | not null, indexed, foreign key |
+| `track_id`      | bigint        | not null, indexed, foreign key |
+| `created_at`    | datetime      | not null                       |
+| `updated_at`    | datetime      | not null                       |
 
 * `playlist_id` references `playlists`
 * `track_id` references `tracks`
@@ -107,13 +107,13 @@
 
 | **column name** | **data type** | **details**                    |
 |-----------------|---------------|--------------------------------|
-| id              | bigint        | not null, primary key          |
-| commenter_id    | bigint        | not null, indexed, foreign key |
-| track_id        | bigint        | not null, indexed, foreign key |
-| timestamp       | float         | not null                       |
-| content         | text          | not null                       |
-| created_at      | datetime      | not null                       |
-| updated_at      | datetime      | not null                       |
+| `id`            | bigint        | not null, primary key          |
+| `commenter_id`  | bigint        | not null, indexed, foreign key |
+| `track_id`      | bigint        | not null, indexed, foreign key |
+| `timestamp`     | float         | not null                       |
+| `content`       | text          | not null                       |
+| `created_at`    | datetime      | not null                       |
+| `updated_at`    | datetime      | not null                       |
 
 * `commenter_id` references `users`
 * `track_id` references `tracks`
@@ -124,11 +124,11 @@
 
 | **column name** | **data type** | **details**                    |
 |-----------------|---------------|--------------------------------|
-| id              | bigint        | not null, primary key          |
-| liker_id        | bigint        | not null, indexed, foreign key |
-| track_id        | bigint        | not null, indexed, foreign key |
-| created_at      | datetime      | not null                       |
-| updated_at      | datetime      | not null                       |
+| `id`            | bigint        | not null, primary key          |
+| `liker_id`      | bigint        | not null, indexed, foreign key |
+| `track_id`      | bigint        | not null, indexed, foreign key |
+| `created_at`    | datetime      | not null                       |
+| `updated_at`    | datetime      | not null                       |
 
 * `liker_id` references `users`
 * `track_id` references `tracks`
