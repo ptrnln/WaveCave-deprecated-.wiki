@@ -4,5 +4,5 @@ Welcome to the WaveCave wiki!
 * [[Feature List|Feature List]]
 * [[Schema|Schema]]
 * [[Sample State|Sample State]]
-* [[Frontend Routes|FrontendRoutes]]
+* [[Frontend Routes|Frontend Routes]]
 
