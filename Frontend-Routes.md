@@ -1,4 +1,4 @@
-# If logged in
+# If not logged in
 
 ## `*`
    - `<Navigation />`
@@ -22,6 +22,7 @@
 ## `/signup`
    - `<SignUpForm />`
 
+
 ## `/:username`
    - `<UserView />`
    - `<TrackIndex />`
@@ -30,22 +31,20 @@
        - `<PlaylistIndexItem />`
    - `<AlbumIndex />`
        - `<AlbumIndexItem />`
-## `tracks/new`
+   - `/:title`
+       - `<TrackView />`
+       - `/update`
+            - `<TrackUpdateForm />`
+## `/upload`
    - `TrackForm`
    - `NavBar`
    - `PlayBar`
-## `tracks/:trackId`
-   - `TrackShow`
-   - `NavBar`
-   - `PlayBar`
-## `tracks/:trackId/edit`
-   - `TrackShow`
-   - `NavBar`
-   - `PlayBar`
+
 ## `playlists/new`
    - `PlaylistForm`
    - `NavBar`
    - `PlayBar`
+
 ## `playlists/:playlistId`
    - `TrackIndex`
        - `TrackIndexItem`
