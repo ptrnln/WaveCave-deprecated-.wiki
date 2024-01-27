@@ -1,30 +1,35 @@
-* `/`
-    - `TrackIndex`
-        - `TrackIndexItem`
-    - `PlaylistIndex`
-        - `PlaylistIndexItem`
-    - `AlbumIndex`
-        - `AlbumIndexItem`
-    - `NavBar`
-    - `PlayBar`
-* `/login`
-    - `SessionForm`
-    - `NavBar`
-    - `PlayBar`
-* `/signup`
-    - `SessionForm`
-    - `NavBar`
-    - `PlayBar`
-* `users/:userId`
-    - `UserShow`
-    - `TrackIndex`
-        - `TrackIndexItem`
-    - `PlaylistIndex`
-        - `PlaylistIndexItem`
-    - `AlbumIndex`
-        - `AlbumIndexItem`
-    - `NavBar`
-    - `PlayBar`
+# If logged in
+
+## `*`
+   - `<Navigation />`
+   - `<AudioPlayerContainer />`
+        - `<AudioControls />`
+        - `<ProgressBar />`
+        - `<AudioPlayer />`
+        - `<TrackDisplay />`
+
+## `/`
+   - `TrackIndex`
+       - `TrackIndexItem`
+   - `PlaylistIndex`
+       - `PlaylistIndexItem`
+   - `AlbumIndex`
+       - `AlbumIndexItem`
+
+## `/login`
+   - `<LoginForm />`
+    
+## `/signup`
+   - `<SignUpForm />`
+
+## `/:username`
+   - `<UserView />`
+   - `<TrackIndex />`
+       - `<TrackIndexItem />`
+   - `<PlaylistIndex />`
+       - `<PlaylistIndexItem />`
+   - `<AlbumIndex />`
+       - `<AlbumIndexItem />`
 * `tracks/new`
     - `TrackForm`
     - `NavBar`
